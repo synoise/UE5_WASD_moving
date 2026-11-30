@@ -29,6 +29,10 @@
     {
       "Name": "RiderLink",
       "Enabled": false
+    },
+    {
+      "Name": "MySpawner",
+      "Enabled": true
     }
   ],
   "TargetPlatforms": [],

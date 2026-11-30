@@ -1,0 +1,17 @@
+using UnrealBuildTool;
+
+public class MySpawner : ModuleRules
+{
+	public MySpawner(ReadOnlyTargetRules Target) : base(Target)
+	{
+		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
+
+		PublicDependencyModuleNames.AddRange(new string[]
+		{
+			"Core",
+			"CoreUObject",
+			"Engine"
+		});
+	}
+}
+
