@@ -10,11 +10,11 @@
 		},
 		{
 			"Name": "GameplayStateTree",
-			"Enabled": true
+			"Enabled": false
 		},
 		{
 			"Name": "VisualStudioTools",
-			"Enabled": true,
+			"Enabled": false,
 			"SupportedTargetPlatforms": [
 				"Win64"
 			],
@@ -22,7 +22,7 @@
 		},
 		{
 			"Name": "RiderLink",
-			"Enabled": false
+			"Enabled": true
 		},
 		{
 			"Name": "MySpawner",
