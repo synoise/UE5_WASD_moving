@@ -7,5 +7,18 @@ FString UMySpawner::CombineStrings(const FString& FirstString, const FString& Se
 	return FirstString + SecondString;
 }
 
-IMPLEMENT_MODULE(FDefaultModuleImpl, MySpawner)
+class FMySpawnerModule : public IModuleInterface
+{
+public:
+	virtual void StartupModule() override
+	{
+		UE_LOG(LogTemp, Log, TEXT("MySpawner plugin started"));
+	}
 
+	virtual void ShutdownModule() override
+	{
+		UE_LOG(LogTemp, Log, TEXT("MySpawner plugin stopped"));
+	}
+};
+
+IMPLEMENT_MODULE(FMySpawnerModule, MySpawner)

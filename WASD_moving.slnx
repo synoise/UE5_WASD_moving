@@ -10,7 +10,7 @@
     <Platform Name="Win64-arm64ec" />
   </Configurations>
   <Folder Name="/Engine/">
-    <Project Path="Intermediate/ProjectFiles/UE5.vcxproj" Id="344c2fbb-2979-3776-838f-75d6dba10abe">
+    <Project Path="Intermediate/ProjectFiles/UE5.vcxproj" Id="f74661bc-0030-39ec-b850-cf9379d288f1">
       <BuildType Project="BuiltWithUnrealBuildTool" />
       <Platform Project="Win64" />
       <Build Project="false" />

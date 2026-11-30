@@ -10,7 +10,22 @@ public class MySpawner : ModuleRules
 		{
 			"Core",
 			"CoreUObject",
-			"Engine"
+			"Engine",
+			"Kismet"
+		});
+
+		PrivateDependencyModuleNames.AddRange(new string[]
+		{
+		});
+
+		PublicIncludePaths.AddRange(new string[]
+		{
+			ModuleDirectory + "/Public"
+		});
+
+		PrivateIncludePaths.AddRange(new string[]
+		{
+			ModuleDirectory + "/Private"
 		});
 	}
 }
