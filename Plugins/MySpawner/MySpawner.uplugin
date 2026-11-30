@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "My Spawner",
+	"Description": "Funkcje Blueprint do łączenia napisów.",
+	"Category": "Blueprint Utilities",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "MySpawner",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
+
