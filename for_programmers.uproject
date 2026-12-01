@@ -34,7 +34,7 @@
 			"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/362651520df94e4fa65492dbcba44ae2"
 		},
 		{
-			"Name": "MySpawner",
+			"Name": "MyZombieSpawningPoints",
 			"Enabled": true
 		}
 	]
