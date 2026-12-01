@@ -3,13 +3,13 @@
 using UnrealBuildTool;
 using System.Collections.Generic;
 
-public class for_programmersTarget : TargetRules
+public class Zombie_ApocalypseTarget : TargetRules
 {
-	public for_programmersTarget(TargetInfo Target) : base(Target)
+	public Zombie_ApocalypseTarget(TargetInfo Target) : base(Target)
 	{
 		Type = TargetType.Game;
 		DefaultBuildSettings = BuildSettingsVersion.V7;
 
-		ExtraModuleNames.AddRange( new string[] { "for_programmers" } );
+		ExtraModuleNames.AddRange( new string[] { "Zombie_Apocalypse" } );
 	}
 }

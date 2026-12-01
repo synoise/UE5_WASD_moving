@@ -2,9 +2,9 @@
 
 using UnrealBuildTool;
 
-public class for_programmers : ModuleRules
+public class Zombie_Apocalypse : ModuleRules
 {
-	public for_programmers(ReadOnlyTargetRules Target) : base(Target)
+	public Zombie_Apocalypse(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 
