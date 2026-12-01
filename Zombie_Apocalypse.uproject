@@ -36,6 +36,10 @@
 		{
 			"Name": "MyZombieSpawningPoints",
 			"Enabled": true
+		},
+		{
+			"Name": "MySandBoxLevel",
+			"Enabled": true
 		}
 	]
 }
