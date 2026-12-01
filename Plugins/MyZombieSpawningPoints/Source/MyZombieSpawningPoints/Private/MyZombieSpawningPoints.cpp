@@ -7,6 +7,11 @@ FString UMyZombieSpawningPoints::CombineStrings(const FString& FirstString, cons
 	return FirstString + SecondString;
 }
 
+float UMyZombieSpawningPoints::AddFloats(float FirstNumber, float SecondNumber)
+{
+	return FirstNumber + SecondNumber;
+}
+
 class FMyZombieSpawningPointsModule : public IModuleInterface
 {
 public:
