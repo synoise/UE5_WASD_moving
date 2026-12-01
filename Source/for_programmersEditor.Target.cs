@@ -3,13 +3,13 @@
 using UnrealBuildTool;
 using System.Collections.Generic;
 
-public class start_hereEditorTarget : TargetRules
+public class for_programmersEditorTarget : TargetRules
 {
-	public start_hereEditorTarget(TargetInfo Target) : base(Target)
+	public for_programmersEditorTarget(TargetInfo Target) : base(Target)
 	{
 		Type = TargetType.Editor;
 		DefaultBuildSettings = BuildSettingsVersion.V7;
 
-		ExtraModuleNames.AddRange( new string[] { "start_here" } );
+		ExtraModuleNames.AddRange( new string[] { "for_programmers" } );
 	}
 }

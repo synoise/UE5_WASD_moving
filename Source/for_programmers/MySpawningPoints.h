@@ -10,8 +10,7 @@
  * 
  */
 UCLASS()
-class START_HERE_API UMySpawningPoints : public UBlueprintFunctionLibrary
+class FOR_PROGRAMMERS_API UMySpawningPoints : public UBlueprintFunctionLibrary
 {
 	GENERATED_BODY()
-	
 };
