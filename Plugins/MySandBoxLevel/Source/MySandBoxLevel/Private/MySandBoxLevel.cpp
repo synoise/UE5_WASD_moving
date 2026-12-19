@@ -144,7 +144,7 @@ void UMySandBoxLevelBPLibrary::UpdateSandBoxFloor(AActor* Player, AActor* Cube)
 		TilesToMove[i]->SetActorLocation(NeededPositions[i], false, nullptr, ETeleportType::TeleportPhysics);
 	}
 
-	if (TilesToMove.Num() > 0 && Cube->GetWorld())
+	if (TilesToMove.Num() > 0 && IsValid(Cube) && Cube->GetWorld())
 		{
 		    if (ANavMeshBoundsVolume* NavVolume = Cast<ANavMeshBoundsVolume>(
 		        UGameplayStatics::GetActorOfClass(Cube->GetWorld(), ANavMeshBoundsVolume::StaticClass())))
