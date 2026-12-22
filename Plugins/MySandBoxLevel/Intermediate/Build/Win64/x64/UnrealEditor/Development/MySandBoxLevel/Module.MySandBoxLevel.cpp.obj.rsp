@@ -1,0 +1,14 @@
+"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySandBoxLevel/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySandBoxLevel/Module.MySandBoxLevel.cpp"
+@"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySandBoxLevel/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySandBoxLevel/MySandBoxLevel.Shared.rsp"
+/FI"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Intermediate/Build/Win64/x64/Zombie_ApocalypseEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h"
+/FI"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySandBoxLevel/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySandBoxLevel/Definitions.MySandBoxLevel.h"
+/Yu"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Intermediate/Build/Win64/x64/Zombie_ApocalypseEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h"
+/Fp"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Intermediate/Build/Win64/x64/Zombie_ApocalypseEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h.pch"
+/Fo"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySandBoxLevel/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySandBoxLevel/Module.MySandBoxLevel.cpp.obj"
+/experimental:log "C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySandBoxLevel/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySandBoxLevel/Module.MySandBoxLevel.cpp.sarif"
+/sourceDependencies "C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySandBoxLevel/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySandBoxLevel/Module.MySandBoxLevel.cpp.dep.json"
+/nologo
+/TP
+/GR-
+/std:c++20
+/wd5054

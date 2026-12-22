@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/experimental:deterministic
+/DEF
+/NAME:"UnrealEditor-MySandBoxLevel.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Intermediate/Build/Win64/x64/Zombie_ApocalypseEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h.obj"
+"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySandBoxLevel/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySandBoxLevel/Module.MySandBoxLevel.cpp.obj"
+/OUT:"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySandBoxLevel/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySandBoxLevel/UnrealEditor-MySandBoxLevel.lib"

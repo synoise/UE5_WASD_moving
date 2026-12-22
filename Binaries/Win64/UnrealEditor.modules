@@ -1,0 +1,8 @@
+{
+	"BuildId": "55116800",
+	"Modules": 
+	{
+		"Zombie_Apocalypse": "UnrealEditor-Zombie_Apocalypse.dll",
+		"start_here": "UnrealEditor-start_here.dll"
+	}
+}

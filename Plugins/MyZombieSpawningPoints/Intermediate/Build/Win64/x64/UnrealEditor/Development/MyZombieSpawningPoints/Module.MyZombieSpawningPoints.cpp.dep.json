@@ -1,0 +1,20 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\piotr\\riderprojects\\ue5_zombie\\plugins\\myzombiespawningpoints\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\myzombiespawningpoints\\module.myzombiespawningpoints.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\piotr\\riderprojects\\ue5_zombie\\intermediate\\build\\win64\\x64\\zombie_apocalypseeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_6.h.pch",
+        "Includes": [
+            "c:\\users\\piotr\\riderprojects\\ue5_zombie\\plugins\\myzombiespawningpoints\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\myzombiespawningpoints\\definitions.myzombiespawningpoints.h",
+            "c:\\users\\piotr\\riderprojects\\ue5_zombie\\plugins\\myzombiespawningpoints\\intermediate\\build\\win64\\unrealeditor\\inc\\myzombiespawningpoints\\uht\\myzombiespawningpoints.gen.cpp",
+            "c:\\users\\piotr\\riderprojects\\ue5_zombie\\plugins\\myzombiespawningpoints\\source\\myzombiespawningpoints\\public\\myzombiespawningpoints.h",
+            "c:\\users\\piotr\\riderprojects\\ue5_zombie\\plugins\\myzombiespawningpoints\\intermediate\\build\\win64\\unrealeditor\\inc\\myzombiespawningpoints\\uht\\myzombiespawningpoints.generated.h",
+            "c:\\users\\piotr\\riderprojects\\ue5_zombie\\plugins\\myzombiespawningpoints\\intermediate\\build\\win64\\unrealeditor\\inc\\myzombiespawningpoints\\uht\\myzombiespawningpoints.init.gen.cpp",
+            "c:\\users\\piotr\\riderprojects\\ue5_zombie\\plugins\\myzombiespawningpoints\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\myzombiespawningpoints\\permoduleinline.gen.cpp",
+            "c:\\program files\\epic games\\ue_5.8\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl",
+            "c:\\users\\piotr\\riderprojects\\ue5_zombie\\plugins\\myzombiespawningpoints\\source\\myzombiespawningpoints\\private\\myzombiespawningpoints.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

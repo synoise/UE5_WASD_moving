@@ -1,0 +1,11 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.MySpawner.cpp.obj": [
+			"MySpawner.gen.cpp.obj",
+			"MySpawner.init.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"MySpawner.cpp.obj"
+		]
+	}
+}

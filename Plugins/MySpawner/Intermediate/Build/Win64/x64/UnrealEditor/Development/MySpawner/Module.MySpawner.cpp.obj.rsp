@@ -1,0 +1,14 @@
+"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySpawner/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySpawner/Module.MySpawner.cpp"
+@"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySpawner/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySpawner/MySpawner.Shared.rsp"
+/FI"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Intermediate/Build/Win64/x64/start_hereEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h"
+/FI"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySpawner/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySpawner/Definitions.MySpawner.h"
+/Yu"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Intermediate/Build/Win64/x64/start_hereEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h"
+/Fp"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Intermediate/Build/Win64/x64/start_hereEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h.pch"
+/Fo"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySpawner/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySpawner/Module.MySpawner.cpp.obj"
+/experimental:log "C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySpawner/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySpawner/Module.MySpawner.cpp.sarif"
+/sourceDependencies "C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySpawner/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySpawner/Module.MySpawner.cpp.dep.json"
+/nologo
+/TP
+/GR-
+/std:c++20
+/wd5054

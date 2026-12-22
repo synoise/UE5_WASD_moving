@@ -1,0 +1,11 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.MyZombieSpawningPoints.cpp.obj": [
+			"MyZombieSpawningPoints.gen.cpp.obj",
+			"MyZombieSpawningPoints.init.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"MyZombieSpawningPoints.cpp.obj"
+		]
+	}
+}

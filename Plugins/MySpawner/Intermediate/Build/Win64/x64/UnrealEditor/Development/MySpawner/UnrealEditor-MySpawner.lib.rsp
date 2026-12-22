@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/experimental:deterministic
+/DEF
+/NAME:"UnrealEditor-MySpawner.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Intermediate/Build/Win64/x64/start_hereEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h.obj"
+"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySpawner/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySpawner/Module.MySpawner.cpp.obj"
+/OUT:"C:/Users/piotr/RiderProjects/UE5_ZOMBIE/Plugins/MySpawner/Intermediate/Build/Win64/x64/UnrealEditor/Development/MySpawner/UnrealEditor-MySpawner.lib"
