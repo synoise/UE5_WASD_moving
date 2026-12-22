@@ -75,3 +75,20 @@ Config/steamvr_ue_editor_app.json
 Config/SteamVRBindings
 Platforms/HoloLens/Config/HoloLensEngine.ini
 .vsconfig
+
+# Odblokuj binaria edytora dla głównego projektu
+!Binaries/
+Binaries/*
+!Binaries/Win64/
+Binaries/Win64/*
+!Binaries/Win64/*.dll
+!Binaries/Win64/*.modules
+!Binaries/Win64/*.target
+
+# Odblokuj binaria edytora dla pluginów
+!Plugins/*/Binaries/
+Plugins/*/Binaries/*
+!Plugins/*/Binaries/Win64/
+Plugins/*/Binaries/Win64/*
+!Plugins/*/Binaries/Win64/*.dll
+!Plugins/*/Binaries/Win64/*.modules
